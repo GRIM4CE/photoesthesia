@@ -1,0 +1,5 @@
+packages:
+  - 'apps/server'
+  - 'apps/web'
+  - 'packages/*'
+  # apps/firmware is intentionally excluded (PlatformIO, not Node.js)

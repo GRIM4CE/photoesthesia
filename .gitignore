@@ -41,3 +41,8 @@ coverage/
 .cache/
 .parcel-cache/
 .turbo/
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
